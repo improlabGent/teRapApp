@@ -93,7 +93,7 @@ define(['./workbox-b2b86277'], (function (workbox) { 'use strict';
     "revision": "18b0acb1ba1f1a8381762dcccd881a38"
   }, {
     "url": "index.html",
-    "revision": "df8e1db8efb6906f39b48e36574f382d"
+    "revision": "934d451cea35078aa660b15a0c5f74e9"
   }, {
     "url": "favicon.svg",
     "revision": "60407eccbf1dcecb6d8e75d779cbc2c3"
@@ -140,7 +140,7 @@ define(['./workbox-b2b86277'], (function (workbox) { 'use strict';
     "url": "assets/logo.png",
     "revision": null
   }, {
-    "url": "assets/index-BA_R52OG.js",
+    "url": "assets/index-WPKo0jKV.js",
     "revision": null
   }, {
     "url": "assets/bg.png",
