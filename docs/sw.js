@@ -93,7 +93,7 @@ define(['./workbox-b2b86277'], (function (workbox) { 'use strict';
     "revision": "18b0acb1ba1f1a8381762dcccd881a38"
   }, {
     "url": "index.html",
-    "revision": "934d451cea35078aa660b15a0c5f74e9"
+    "revision": "3dfd373b57dee2fe62d1594587ef8f22"
   }, {
     "url": "favicon.svg",
     "revision": "60407eccbf1dcecb6d8e75d779cbc2c3"
@@ -140,7 +140,7 @@ define(['./workbox-b2b86277'], (function (workbox) { 'use strict';
     "url": "assets/logo.png",
     "revision": null
   }, {
-    "url": "assets/index-WPKo0jKV.js",
+    "url": "assets/index--qB6mZvu.js",
     "revision": null
   }, {
     "url": "assets/bg.png",
@@ -153,6 +153,9 @@ define(['./workbox-b2b86277'], (function (workbox) { 'use strict';
     "revision": null
   }, {
     "url": "assets/FUS-eSYpZJ1-.png",
+    "revision": null
+  }, {
+    "url": "assets/dict/d30_Kerst_en_nieuwjaar-0ed6cGT3.js",
     "revision": null
   }, {
     "url": "assets/dict/d29_Veelgebruikte_woorden-CmNb5G67.js",
@@ -268,10 +271,12 @@ define(['./workbox-b2b86277'], (function (workbox) { 'use strict';
   }, {
     "url": "manifest.webmanifest",
     "revision": "626525331cd1d2ff694aef81f9c3f822"
-  }], {});
+  }], {
+    "ignoreURLParametersMatching": [/^utm_/, /^fbclid$/, /^thema$/]
+  });
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html")));
-  workbox.registerRoute(/\/behind_barz-[^/]+\.mp3$/, new workbox.CacheFirst({
+  workbox.registerRoute(/\/(?:behind_barz|free_dababy_type_beat_deck_the_halls_christmas_type_beat_160kbit_opus)-[^/]+\.mp3$/, new workbox.CacheFirst({
     "cacheName": "rijmspel-offline-song",
     plugins: [new workbox.RangeRequestsPlugin(), new workbox.CacheableResponsePlugin({
       statuses: [0, 200]
